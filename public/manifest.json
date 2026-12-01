@@ -1,0 +1,17 @@
+{
+  "short_name": "Hisabo",
+  "name": "Hisabo - Smart Shop Assistant",
+  "icons": [
+    {
+      "src": "/image%202.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "any"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#fbf9f4",
+  "theme_color": "#135d47",
+  "display": "standalone",
+  "orientation": "portrait"
+}
